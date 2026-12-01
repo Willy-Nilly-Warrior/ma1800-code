@@ -1,0 +1,58 @@
+a:link {
+    color: black;
+    text-decoration: none;
+}
+
+a:visited {
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover { 
+    color: pink;
+    text-decoration: none;
+}
+
+a:active {
+    color: black;
+    text-decoration: none;
+}
+
+body {
+    background: yellow;
+    margin: 0;
+    padding: 0
+}
+
+pre {
+    font-family: monospace;
+    font: size 28px;
+    line-height: 1.4;
+    color: black;
+
+    white-space: pre-space;
+}
+
+#midDIV {
+    border: 10px dashed red;
+    -webkit-animation: mymove 1s infinite;
+    animation: mymove 1s infinite;
+
+    margin-top:0px;
+    font-size:1em;
+    width: 900px;
+    margin-left:300px;
+    background: gray;
+}
+
+/* Chrome, opera etc*/
+@-webikit-keyframes mymove {
+    50% {word-spacing: 170px;}
+    50% {letter-spacing: 40px;}
+}
+
+/*other sites*/
+@keyframes mymove {
+    50% {word-spacing: 170px;}
+    50% {letter-spacing: 40px;}
+}
